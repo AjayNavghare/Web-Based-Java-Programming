@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+  
+  <bean class="org.ajay.beans.Student" id="stuId">
+  
+  	<property name="name" value="Ajay Navghare" />
+  	<property name="rollno" value="115" />
+  	<property name="marks" value="90.4f" />
+  
+  
+  </bean>
+
+</beans>
